@@ -6,4 +6,4 @@ import { Component } from '@angular/core';
   imports: [Calculator],
   templateUrl: './calculator-view.html',
 })
-export default class CalculatorView { }
+export class CalculatorView { }

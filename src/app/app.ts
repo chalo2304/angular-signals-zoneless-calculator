@@ -9,4 +9,11 @@ import { RouterOutlet } from '@angular/router';
 })
 export class App {
   protected readonly title = signal('zoneless-calculator');
+  protected readonly subtitle = signal('Hola mundo');
+
+  method1() {
+    console.log('Hola desde method1');
+  }
+
+  private method2() {}
 }
